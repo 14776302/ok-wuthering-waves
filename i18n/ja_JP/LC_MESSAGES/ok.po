@@ -805,17 +805,110 @@ msgstr "テレポートするボスチャレンジ"
 msgid "From Top to Bottom, Starting with 1"
 msgstr "上から下へ、1から開始"
 
+msgid "Characters"
+msgstr "キャラクター"
+
+msgid "Character Code"
+msgstr "キャラクターコード"
+
+msgid "Use built in"
+msgstr "内蔵を使用"
+
+msgid "Use custom"
+msgstr "カスタムを使用"
+
+msgid "Ask AI"
+msgstr "AIに相談"
+
+msgid "How To"
+msgstr "使い方"
+
 msgid "Save"
 msgstr "保存"
+
+msgid "Custom code saved"
+msgstr "カスタムコードを保存しました"
+
+msgid "Unsaved changes"
+msgstr "未保存の変更"
+
+msgid "Unsaved Changes"
+msgstr "未保存の変更"
+
+msgid "Discard unsaved character code changes?"
+msgstr "未保存のキャラクターコードの変更を破棄しますか？"
+
+msgid "Saved and reloaded"
+msgstr "保存して再読み込みしました"
+
+msgid "Custom character code saved and reloaded."
+msgstr "カスタムキャラクターコードを保存して再読み込みしました。"
 
 msgid "Success"
 msgstr "成功"
 
+msgid "Using built in code"
+msgstr "内蔵コードを使用中"
+
 msgid "Error"
 msgstr "エラー"
 
+msgid "Ask AI template copied. Paste it into an AI chatbot."
+msgstr "AI用テンプレートをコピーしました。AIチャットボットに貼り付けてください。"
+
+msgid "Copied"
+msgstr "コピー済み"
+
+msgid ""
+"Choose Use custom to edit a character's Python code. Use built-in mode to read and select the original code.\n"
+"\n"
+"Ask AI copies a prompt to the clipboard with the full current code at the top. Paste it into an AI chatbot, describe the change after 'I want to implement:', and ask it to return the full modified code.\n"
+"\n"
+"Paste the returned code back into this editor, review the highlighted changed lines, then click Save to apply changes."
+msgstr ""
+"カスタムを使用を選ぶと、キャラクターの Python コードを編集できます。内蔵モードでは元のコードを読み取り、選択できます。\n"
+"\n"
+"AIに相談は、現在の完全なコードを先頭に含むプロンプトをクリップボードにコピーします。AIチャットボットに貼り付け、'I want to implement:' の後に変更内容を書き、完全な修正済みコードを返すよう依頼してください。\n"
+"\n"
+"返されたコードをこのエディターに貼り付け、ハイライトされた変更行を確認してから、保存をクリックして変更を適用します。"
+
 msgid "Reset"
 msgstr "リセット"
+
+msgid "Reset this character to built in code and remove the custom code?"
+msgstr "このキャラクターを内蔵コードに戻し、カスタムコードを削除しますか？"
+
+msgid ""
+"Custom code matches built in code. Removed custom code and switched to built"
+" in."
+msgstr "カスタムコードは内蔵コードと同じです。カスタムコードを削除し、内蔵に切り替えました。"
+
+msgid "Custom code reset to built in code."
+msgstr "カスタムコードを内蔵コードにリセットしました。"
+
+msgid "Contribute Code"
+msgstr "コードを貢献"
+
+msgid "I want to implement:"
+msgstr "実装したい内容:"
+
+msgid "Please modify the full {class_name} character automation code above."
+msgstr "上記の {class_name} キャラクター自動化コード全体を修正してください。"
+
+msgid ""
+"Return only the complete modified Python code for the whole file, not a "
+"patch and not an explanation."
+msgstr "パッチや説明ではなく、ファイル全体の完全な修正済み Python コードのみを返してください。"
+
+msgid ""
+"Keep the class name as {class_name}. Preserve imports that are still needed."
+msgstr "クラス名は {class_name} のままにしてください。必要な import は残してください。"
+
+msgid ""
+"Use this BaseChar reference while reasoning about helper methods, task APIs,"
+" state, switching, cooldowns, and combat flow:"
+msgstr ""
+"ヘルパーメソッド、タスク API、状態、切り替え、クールダウン、戦闘フローを検討する際は、この BaseChar リファレンスを使用してください:"
 
 msgid "Rover: Spectro"
 msgstr "漂泊者・回折"
@@ -1127,8 +1220,23 @@ msgstr "ゲームとokwwの言語は簡体字/繁体字中国語、解像度は1
 msgid "Switch to Healer before and after Combat"
 msgstr "戦闘前後にヒーラーへ切り替える"
 
+msgid "All fields are required."
+msgstr "すべての項目を入力してください。"
+
 msgid "Author"
 msgstr "作者"
+
+msgid "Choose Export Folder"
+msgstr "エクスポート先フォルダーを選択"
+
+msgid "Confirm Import"
+msgstr "インポートを確認"
+
+msgid "Create Team"
+msgstr "チームを作成"
+
+msgid "Create or import a team to edit character code."
+msgstr "キャラクターコードを編集するには、チームを作成またはインポートしてください。"
 
 msgid "Description"
 msgstr "説明"
@@ -1136,20 +1244,131 @@ msgstr "説明"
 msgid "Export"
 msgstr "エクスポート"
 
+msgid "Export Team"
+msgstr "チームをエクスポート"
+
+msgid "Import"
+msgstr "インポート"
+
+msgid "Import Team"
+msgstr "チームをインポート"
+
+msgid "Importing will override the local code for this team."
+msgstr "インポートすると、このチームのローカルコードが上書きされます。"
+
+msgid "Invalid Team Archive"
+msgstr "無効なチームアーカイブ"
+
+msgid "Missing Information"
+msgstr "情報が不足しています"
+
+msgid "Modified"
+msgstr "更新日時"
+
+msgid "Name"
+msgstr "名前"
+
 msgid "No shared code is available for this team."
 msgstr "このチームで共有されているコードはありません。"
+
+msgid "Reset Character Code"
+msgstr "キャラクターコードをリセット"
+
+msgid "Reset this character to built in code for this team?"
+msgstr "このチームのキャラクターを組み込みコードに戻しますか？"
+
+msgid "Reset to Built In"
+msgstr "組み込みコードに戻す"
+
+msgid "Save changes before exporting."
+msgstr "エクスポートする前に変更を保存してください。"
+
+msgid "Select 3 different characters"
+msgstr "異なるキャラクターを3人選択"
 
 msgid "Size"
 msgstr "サイズ"
 
+msgid "Team"
+msgstr "チーム"
+
+msgid "Team Workshop"
+msgstr "チームワークショップ"
+
+msgid "Team character code saved and reloaded for the matching team."
+msgstr "チーム用キャラクターコードを保存し、一致するチームに再読み込みしました。"
+
+msgid "Team character code saved."
+msgstr "チーム用キャラクターコードを保存しました。"
+
+msgid "Team created."
+msgstr "チームを作成しました。"
+
+msgid "Team exported to {path}"
+msgstr "チームを {path} にエクスポートしました"
+
+msgid "Team imported and reloaded for the matching team."
+msgstr "チームをインポートし、一致するチームに再読み込みしました。"
+
+msgid "Team imported."
+msgstr "チームをインポートしました。"
+
+msgid "Teams"
+msgstr "チーム"
+
+msgid "The archive is for a different team."
+msgstr "このアーカイブは別のチーム用です。"
+
+msgid "Upload Team"
+msgstr "チームをアップロード"
+
 msgid "Version"
 msgstr "バージョン"
+
+msgid "Workshop"
+msgstr "ワークショップ"
+
+msgid "Workshop Error"
+msgstr "ワークショップエラー"
+
+msgid "Workshop archive is too large."
+msgstr "ワークショップのアーカイブが大きすぎます。"
+
+msgid "Workshop download URL is invalid."
+msgstr "ワークショップのダウンロード URL が無効です。"
+
+msgid "Zip files (*.zip)"
+msgstr "ZIP ファイル (*.zip)"
+
+msgid "Workshop response is too large."
+msgstr "ワークショップの応答が大きすぎます。"
+
+msgid "Workshop returned invalid JSON."
+msgstr "ワークショップから無効な JSON が返されました。"
+
+msgid "Workshop response is invalid."
+msgstr "ワークショップの応答が無効です。"
+
+msgid "Workshop returned a different team."
+msgstr "ワークショップから別のチームが返されました。"
 
 msgid "Cancel"
 msgstr "キャンセル"
 
 msgid "Close"
 msgstr "閉じる"
+
+msgid "{team_name} - Team Workshop"
+msgstr "{team_name} - チームワークショップ"
+
+msgid "Delete Team"
+msgstr "チームを削除"
+
+msgid "Permanently delete the team {team}?"
+msgstr "チーム {team} を完全に削除しますか？"
+
+msgid "Team deleted."
+msgstr "チームを削除しました。"
 
 msgid "JingRan"
 msgstr "景燃"
@@ -1172,6 +1391,20 @@ msgstr "ゲームアセットの品質設定を読み取れませんでした。
 
 msgid "Roccia C6"
 msgstr "ロココ 6凸（メインアタッカー）"
+
+msgid "Export Selected"
+msgstr "選択したチームをエクスポート"
+
+
+msgid "Export Current"
+msgstr "現在のチームをエクスポート"
+
+
+msgid "No current team detected."
+msgstr "現在のチームを検出できませんでした。"
+
+msgid "Team Info"
+msgstr "チーム説明"
 
 #, python-brace-format
 msgid "could not find char {index} {info} {highest_confidence}"
@@ -1334,6 +1567,16 @@ msgstr "目標と現在のステータスが同じです。音骸の絞り込み
 #, python-brace-format
 msgid "Cannot open screenshot folder: {e}"
 msgstr "スクリーンショットフォルダーを開けません: {e}"
+
+#, python-brace-format
+msgid "Unknown character: {class_name}"
+msgstr "不明なキャラクター: {class_name}"
+
+msgid "Save custom code before enabling custom mode"
+msgstr "カスタムモードを有効にする前にコードを保存してください"
+
+msgid "Character code must be text"
+msgstr "キャラクターのコードはテキストで入力してください"
 
 msgid "check weekly garden"
 msgstr "週間の楽園タスクを確認します"

@@ -50,7 +50,17 @@ def get_default_buff_time(char_type=CharType.MAIN_DPS):
     return DEFAULT_BUFF_TIME_BY_TYPE.get(CharType(char_type or CharType.MAIN_DPS), 0)
 
 
-class BaseChar:
+class _CharMeta(type):
+    # 自訂角色類別從檔案載入，不繼承內建類別。
+    # 用 _builtin_cls 讓 isinstance(char, ShoreKeeper) 這類隊友判斷仍然認得它。
+    def __instancecheck__(cls, instance):
+        if super().__instancecheck__(instance):
+            return True
+        builtin_cls = getattr(type(instance), '_builtin_cls', None)
+        return builtin_cls is not None and issubclass(builtin_cls, cls)
+
+
+class BaseChar(metaclass=_CharMeta):
     """角色基类，定义了游戏角色的通用属性和行为。
 
     AI editing guide:

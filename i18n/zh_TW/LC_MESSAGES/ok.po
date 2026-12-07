@@ -855,17 +855,109 @@ msgstr "傳送到第幾個Boss挑戰"
 msgid "From Top to Bottom, Starting with 1"
 msgstr "從上到下，從1開始"
 
+msgid "Characters"
+msgstr "角色"
+
+msgid "Character Code"
+msgstr "角色程式碼"
+
+msgid "Use built in"
+msgstr "使用內建"
+
+msgid "Use custom"
+msgstr "使用自訂"
+
+msgid "Ask AI"
+msgstr "詢問 AI"
+
+msgid "How To"
+msgstr "使用說明"
+
 msgid "Save"
 msgstr "儲存"
+
+msgid "Custom code saved"
+msgstr "已儲存自訂程式碼"
+
+msgid "Unsaved changes"
+msgstr "未儲存的變更"
+
+msgid "Unsaved Changes"
+msgstr "未儲存的變更"
+
+msgid "Discard unsaved character code changes?"
+msgstr "要放棄未儲存的角色程式碼變更嗎？"
+
+msgid "Saved and reloaded"
+msgstr "已儲存並重新載入"
+
+msgid "Custom character code saved and reloaded."
+msgstr "已儲存並重新載入自訂角色程式碼。"
 
 msgid "Success"
 msgstr "成功"
 
+msgid "Using built in code"
+msgstr "正在使用內建程式碼"
+
 msgid "Error"
 msgstr "錯誤"
 
+msgid "Ask AI template copied. Paste it into an AI chatbot."
+msgstr "AI 提示模板已複製。請貼到 AI 聊天機器人中。"
+
+msgid "Copied"
+msgstr "已複製"
+
+msgid ""
+"Choose Use custom to edit a character's Python code. Use built-in mode to read and select the original code.\n"
+"\n"
+"Ask AI copies a prompt to the clipboard with the full current code at the top. Paste it into an AI chatbot, describe the change after 'I want to implement:', and ask it to return the full modified code.\n"
+"\n"
+"Paste the returned code back into this editor, review the highlighted changed lines, then click Save to apply changes."
+msgstr ""
+"選擇使用自訂來編輯角色的 Python 程式碼。內建模式可閱讀並選取原始程式碼。\n"
+"\n"
+"詢問 AI 會將提示詞複製到剪貼簿，提示詞頂部包含目前完整程式碼。將它貼到 AI 聊天機器人中，在 'I want to implement:' 後描述你想修改的內容，並要求它回傳完整修改後的程式碼。\n"
+"\n"
+"將回傳的程式碼貼回此編輯器，檢查醒目標示的變更行，然後點擊儲存以套用變更。"
+
 msgid "Reset"
 msgstr "重設"
+
+msgid "Reset this character to built in code and remove the custom code?"
+msgstr "要將此角色重設為內建程式碼並移除自訂程式碼嗎？"
+
+msgid ""
+"Custom code matches built in code. Removed custom code and switched to built"
+" in."
+msgstr "自訂程式碼與內建程式碼相同。已移除自訂程式碼並切換到內建。"
+
+msgid "Custom code reset to built in code."
+msgstr "自訂程式碼已重設為內建程式碼。"
+
+msgid "Contribute Code"
+msgstr "貢獻程式碼"
+
+msgid "I want to implement:"
+msgstr "我想實作："
+
+msgid "Please modify the full {class_name} character automation code above."
+msgstr "請修改上方完整的 {class_name} 角色自動化程式碼。"
+
+msgid ""
+"Return only the complete modified Python code for the whole file, not a "
+"patch and not an explanation."
+msgstr "只回傳整個檔案完整修改後的 Python 程式碼，不要回傳補丁或解釋。"
+
+msgid ""
+"Keep the class name as {class_name}. Preserve imports that are still needed."
+msgstr "保持類別名稱為 {class_name}。保留仍然需要的 import。"
+
+msgid ""
+"Use this BaseChar reference while reasoning about helper methods, task APIs,"
+" state, switching, cooldowns, and combat flow:"
+msgstr "在思考輔助方法、任務 API、狀態、切人、冷卻和戰鬥流程時，請使用這個 BaseChar 參考："
 
 msgid "Rover: Spectro"
 msgstr "漂泊者·衍射"
@@ -1255,8 +1347,23 @@ msgstr "⏭️ 任務中跳過對話"
 msgid "🌊 Tacet Suppression"
 msgstr "🌊 無音區"
 
+msgid "All fields are required."
+msgstr "所有欄位均為必填。"
+
 msgid "Author"
 msgstr "作者"
+
+msgid "Choose Export Folder"
+msgstr "選擇匯出資料夾"
+
+msgid "Confirm Import"
+msgstr "確認匯入"
+
+msgid "Create Team"
+msgstr "建立隊伍"
+
+msgid "Create or import a team to edit character code."
+msgstr "建立或匯入隊伍以編輯角色程式碼。"
 
 msgid "Description"
 msgstr "說明"
@@ -1264,20 +1371,131 @@ msgstr "說明"
 msgid "Export"
 msgstr "匯出"
 
+msgid "Export Team"
+msgstr "匯出隊伍"
+
+msgid "Import"
+msgstr "匯入"
+
+msgid "Import Team"
+msgstr "匯入隊伍"
+
+msgid "Importing will override the local code for this team."
+msgstr "匯入將覆蓋此隊伍的本機程式碼。"
+
+msgid "Invalid Team Archive"
+msgstr "無效的隊伍壓縮檔"
+
+msgid "Missing Information"
+msgstr "資訊不完整"
+
+msgid "Modified"
+msgstr "修改時間"
+
+msgid "Name"
+msgstr "名稱"
+
 msgid "No shared code is available for this team."
 msgstr "此隊伍目前沒有共享程式碼。"
+
+msgid "Reset Character Code"
+msgstr "重設角色程式碼"
+
+msgid "Reset this character to built in code for this team?"
+msgstr "將此隊伍中的角色重設為內建程式碼？"
+
+msgid "Reset to Built In"
+msgstr "重設為內建程式碼"
+
+msgid "Save changes before exporting."
+msgstr "請先儲存變更再匯出。"
+
+msgid "Select 3 different characters"
+msgstr "選擇3個不同的角色"
 
 msgid "Size"
 msgstr "大小"
 
+msgid "Team"
+msgstr "隊伍"
+
+msgid "Team Workshop"
+msgstr "隊伍工坊"
+
+msgid "Team character code saved and reloaded for the matching team."
+msgstr "隊伍角色程式碼已儲存，並為相符的隊伍重新載入。"
+
+msgid "Team character code saved."
+msgstr "隊伍角色程式碼已儲存。"
+
+msgid "Team created."
+msgstr "隊伍已建立。"
+
+msgid "Team exported to {path}"
+msgstr "隊伍已匯出至 {path}"
+
+msgid "Team imported and reloaded for the matching team."
+msgstr "隊伍已匯入，並為相符的隊伍重新載入。"
+
+msgid "Team imported."
+msgstr "隊伍已匯入。"
+
+msgid "Teams"
+msgstr "隊伍"
+
+msgid "The archive is for a different team."
+msgstr "此壓縮檔屬於其他隊伍。"
+
+msgid "Upload Team"
+msgstr "上傳隊伍"
+
 msgid "Version"
 msgstr "版本"
+
+msgid "Workshop"
+msgstr "工坊"
+
+msgid "Workshop Error"
+msgstr "工坊錯誤"
+
+msgid "Workshop archive is too large."
+msgstr "工坊壓縮檔過大。"
+
+msgid "Workshop download URL is invalid."
+msgstr "工坊下載網址無效。"
+
+msgid "Zip files (*.zip)"
+msgstr "ZIP 檔案 (*.zip)"
+
+msgid "Workshop response is too large."
+msgstr "工坊回應過大。"
+
+msgid "Workshop returned invalid JSON."
+msgstr "工坊傳回了無效的 JSON。"
+
+msgid "Workshop response is invalid."
+msgstr "工坊回應無效。"
+
+msgid "Workshop returned a different team."
+msgstr "工坊傳回了其他隊伍。"
 
 msgid "Cancel"
 msgstr "取消"
 
 msgid "Close"
 msgstr "關閉"
+
+msgid "{team_name} - Team Workshop"
+msgstr "{team_name} - 隊伍工坊"
+
+msgid "Delete Team"
+msgstr "刪除隊伍"
+
+msgid "Permanently delete the team {team}?"
+msgstr "確定要永久刪除隊伍 {team} 嗎？"
+
+msgid "Team deleted."
+msgstr "隊伍已刪除。"
 
 msgid "JingRan"
 msgstr "景燃"
@@ -1303,6 +1521,20 @@ msgstr "讀取遊戲資源畫質設定失敗，將使用高畫質（HD）資源�
 
 msgid "Roccia C6"
 msgstr "洛可可6鏈（主輸出）"
+
+msgid "Export Selected"
+msgstr "匯出所選隊伍"
+
+
+msgid "Export Current"
+msgstr "匯出目前隊伍"
+
+
+msgid "No current team detected."
+msgstr "未偵測到目前隊伍。"
+
+msgid "Team Info"
+msgstr "隊伍說明"
 
 #, python-brace-format
 msgid "could not find char {index} {info} {highest_confidence}"
@@ -1462,6 +1694,16 @@ msgstr "目標屬性和當前屬性相同, 請修改聲骸過濾條件!"
 #, python-brace-format
 msgid "Cannot open screenshot folder: {e}"
 msgstr "無法開啟截圖資料夾: {e}"
+
+#, python-brace-format
+msgid "Unknown character: {class_name}"
+msgstr "未知角色：{class_name}"
+
+msgid "Save custom code before enabling custom mode"
+msgstr "啟用自定義模式前請先儲存自定義程式碼"
+
+msgid "Character code must be text"
+msgstr "角色程式碼必須為文字"
 
 msgid "check weekly garden"
 msgstr "檢查每週樂園任務"

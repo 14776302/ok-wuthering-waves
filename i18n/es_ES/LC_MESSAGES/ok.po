@@ -859,17 +859,122 @@ msgstr "Desafio de jefe al que teletransportar"
 msgid "From Top to Bottom, Starting with 1"
 msgstr "De arriba a abajo, empezando en 1"
 
+msgid "Characters"
+msgstr "Personajes"
+
+msgid "Character Code"
+msgstr "Código del personaje"
+
+msgid "Use built in"
+msgstr "Usar integrado"
+
+msgid "Use custom"
+msgstr "Usar personalizado"
+
+msgid "Ask AI"
+msgstr "Preguntar a la IA"
+
+msgid "How To"
+msgstr "Cómo usar"
+
 msgid "Save"
 msgstr "Guardar"
+
+msgid "Custom code saved"
+msgstr "Código personalizado guardado"
+
+msgid "Unsaved changes"
+msgstr "Cambios sin guardar"
+
+msgid "Unsaved Changes"
+msgstr "Cambios sin guardar"
+
+msgid "Discard unsaved character code changes?"
+msgstr "¿Descartar los cambios sin guardar del código del personaje?"
+
+msgid "Saved and reloaded"
+msgstr "Guardado y recargado"
+
+msgid "Custom character code saved and reloaded."
+msgstr "Código personalizado del personaje guardado y recargado."
 
 msgid "Success"
 msgstr "Éxito"
 
+msgid "Using built in code"
+msgstr "Usando código integrado"
+
 msgid "Error"
 msgstr "Error"
 
+msgid "Ask AI template copied. Paste it into an AI chatbot."
+msgstr "Plantilla para IA copiada. Pégala en un chatbot de IA."
+
+msgid "Copied"
+msgstr "Copiado"
+
+msgid ""
+"Choose Use custom to edit a character's Python code. Use built-in mode to read and select the original code.\n"
+"\n"
+"Ask AI copies a prompt to the clipboard with the full current code at the top. Paste it into an AI chatbot, describe the change after 'I want to implement:', and ask it to return the full modified code.\n"
+"\n"
+"Paste the returned code back into this editor, review the highlighted changed lines, then click Save to apply changes."
+msgstr ""
+"Elige Usar personalizado para editar el código Python de un personaje. El modo integrado permite leer y seleccionar el código original.\n"
+"\n"
+"Preguntar a la IA copia al portapapeles una plantilla con el código completo actual al principio. Pégala en un chatbot de IA, describe el cambio después de 'I want to implement:' y pídele que devuelva el código completo modificado.\n"
+"\n"
+"Pega el código devuelto en este editor, revisa las líneas resaltadas y haz clic en Guardar para aplicar los cambios."
+
 msgid "Reset"
 msgstr "Restablecer"
+
+msgid "Reset this character to built in code and remove the custom code?"
+msgstr ""
+"¿Restablecer este personaje al código integrado y eliminar el código "
+"personalizado?"
+
+msgid ""
+"Custom code matches built in code. Removed custom code and switched to built"
+" in."
+msgstr ""
+"El c?digo personalizado coincide con el integrado. Se elimin? el c?digo "
+"personalizado y se cambi? al integrado."
+
+msgid "Custom code reset to built in code."
+msgstr "Código personalizado restablecido al código integrado."
+
+msgid "Contribute Code"
+msgstr "Contribuir código"
+
+msgid "I want to implement:"
+msgstr "Quiero implementar:"
+
+msgid "Please modify the full {class_name} character automation code above."
+msgstr ""
+"Modifica el código completo de automatización del personaje {class_name} "
+"anterior."
+
+msgid ""
+"Return only the complete modified Python code for the whole file, not a "
+"patch and not an explanation."
+msgstr ""
+"Devuelve solo el código Python completo modificado de todo el archivo, no un"
+" parche ni una explicación."
+
+msgid ""
+"Keep the class name as {class_name}. Preserve imports that are still needed."
+msgstr ""
+"Mantén el nombre de la clase como {class_name}. Conserva las importaciones "
+"que sigan siendo necesarias."
+
+msgid ""
+"Use this BaseChar reference while reasoning about helper methods, task APIs,"
+" state, switching, cooldowns, and combat flow:"
+msgstr ""
+"Usa esta referencia de BaseChar para razonar sobre m?todos auxiliares, API "
+"de tareas, estado, cambios de personaje, tiempos de recarga y flujo de "
+"combate:"
 
 msgid "自动周常乐园"
 msgstr "Jardín semanal automático"
@@ -1037,8 +1142,23 @@ msgstr "El juego y okww deben estar en chino simplificado/tradicional; se requie
 msgid "Switch to Healer before and after Combat"
 msgstr "Cambiar al sanador antes y después del combate"
 
+msgid "All fields are required."
+msgstr "Todos los campos son obligatorios."
+
 msgid "Author"
 msgstr "Autor"
+
+msgid "Choose Export Folder"
+msgstr "Elegir carpeta de exportación"
+
+msgid "Confirm Import"
+msgstr "Confirmar importación"
+
+msgid "Create Team"
+msgstr "Crear equipo"
+
+msgid "Create or import a team to edit character code."
+msgstr "Crea o importa un equipo para editar el código de los personajes."
 
 msgid "Description"
 msgstr "Descripción"
@@ -1046,20 +1166,131 @@ msgstr "Descripción"
 msgid "Export"
 msgstr "Exportar"
 
+msgid "Export Team"
+msgstr "Exportar equipo"
+
+msgid "Import"
+msgstr "Importar"
+
+msgid "Import Team"
+msgstr "Importar equipo"
+
+msgid "Importing will override the local code for this team."
+msgstr "La importación sobrescribirá el código local de este equipo."
+
+msgid "Invalid Team Archive"
+msgstr "Archivo de equipo no válido"
+
+msgid "Missing Information"
+msgstr "Falta información"
+
+msgid "Modified"
+msgstr "Modificado"
+
+msgid "Name"
+msgstr "Nombre"
+
 msgid "No shared code is available for this team."
 msgstr "No hay código compartido disponible para este equipo."
+
+msgid "Reset Character Code"
+msgstr "Restablecer código del personaje"
+
+msgid "Reset this character to built in code for this team?"
+msgstr "¿Restablecer este personaje al código integrado para este equipo?"
+
+msgid "Reset to Built In"
+msgstr "Restablecer al integrado"
+
+msgid "Save changes before exporting."
+msgstr "Guarda los cambios antes de exportar."
+
+msgid "Select 3 different characters"
+msgstr "Selecciona 3 personajes diferentes"
 
 msgid "Size"
 msgstr "Tamaño"
 
+msgid "Team"
+msgstr "Equipo"
+
+msgid "Team Workshop"
+msgstr "Taller de equipos"
+
+msgid "Team character code saved and reloaded for the matching team."
+msgstr "Código del personaje guardado y recargado para el equipo coincidente."
+
+msgid "Team character code saved."
+msgstr "Código del personaje del equipo guardado."
+
+msgid "Team created."
+msgstr "Equipo creado."
+
+msgid "Team exported to {path}"
+msgstr "Equipo exportado a {path}"
+
+msgid "Team imported and reloaded for the matching team."
+msgstr "Equipo importado y recargado para el equipo coincidente."
+
+msgid "Team imported."
+msgstr "Equipo importado."
+
+msgid "Teams"
+msgstr "Equipos"
+
+msgid "The archive is for a different team."
+msgstr "El archivo pertenece a otro equipo."
+
+msgid "Upload Team"
+msgstr "Subir equipo"
+
 msgid "Version"
 msgstr "Versión"
+
+msgid "Workshop"
+msgstr "Taller"
+
+msgid "Workshop Error"
+msgstr "Error del taller"
+
+msgid "Workshop archive is too large."
+msgstr "El archivo del taller es demasiado grande."
+
+msgid "Workshop download URL is invalid."
+msgstr "La URL de descarga del taller no es válida."
+
+msgid "Zip files (*.zip)"
+msgstr "Archivos ZIP (*.zip)"
+
+msgid "Workshop response is too large."
+msgstr "La respuesta del taller es demasiado grande."
+
+msgid "Workshop returned invalid JSON."
+msgstr "El taller devolvió un JSON no válido."
+
+msgid "Workshop response is invalid."
+msgstr "La respuesta del taller no es válida."
+
+msgid "Workshop returned a different team."
+msgstr "El taller devolvió un equipo diferente."
 
 msgid "Cancel"
 msgstr "Cancelar"
 
 msgid "Close"
 msgstr "Cerrar"
+
+msgid "{team_name} - Team Workshop"
+msgstr "{team_name} - Taller de equipos"
+
+msgid "Delete Team"
+msgstr "Eliminar equipo"
+
+msgid "Permanently delete the team {team}?"
+msgstr "¿Eliminar permanentemente el equipo {team}?"
+
+msgid "Team deleted."
+msgstr "Equipo eliminado."
 
 msgid "JingRan"
 msgstr "Jingran"
@@ -1082,6 +1313,20 @@ msgstr "No se pudo leer la configuración de calidad de los recursos del juego. 
 
 msgid "Roccia C6"
 msgstr "Roccia C6 (DPS principal)"
+
+msgid "Export Selected"
+msgstr "Exportar equipo seleccionado"
+
+
+msgid "Export Current"
+msgstr "Exportar equipo actual"
+
+
+msgid "No current team detected."
+msgstr "No se ha detectado el equipo actual."
+
+msgid "Team Info"
+msgstr "Info del equipo"
 
 #, python-brace-format
 msgid "could not find char {index} {info} {highest_confidence}"
@@ -1250,6 +1495,16 @@ msgstr "El atributo objetivo coincide con el actual. Cambia el filtro de Ecos"
 #, python-brace-format
 msgid "Cannot open screenshot folder: {e}"
 msgstr "No se puede abrir la carpeta de capturas: {e}"
+
+#, python-brace-format
+msgid "Unknown character: {class_name}"
+msgstr "Personaje desconocido: {class_name}"
+
+msgid "Save custom code before enabling custom mode"
+msgstr "Guarda el código personalizado antes de activar el modo personalizado"
+
+msgid "Character code must be text"
+msgstr "El código del personaje debe ser texto"
 
 msgid "check weekly garden"
 msgstr "Se comprueba la tarea semanal del jardín"
